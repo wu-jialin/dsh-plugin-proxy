@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-proxy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "为 DeepSeek Harness 插件配置网络代理：指定哪些插件走哪个代理。",
   "license": "MIT",
   "repository": {
