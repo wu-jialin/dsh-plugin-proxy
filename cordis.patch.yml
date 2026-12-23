@@ -1,0 +1,6 @@
+# dsh-plugin-proxy 的能力包：往 profile 的插件清单里插入一行。
+# 这个插件自己不带任何工具；它注册一个名为 pluginProxy 的 Cordis 服务。
+- insert:
+    - id: plugin-proxy
+      name: 'dsh-plugin-proxy'
+      config: {}

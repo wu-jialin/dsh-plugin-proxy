@@ -1,0 +1,7 @@
+node_modules/
+!test/fixtures/node_modules/
+!test/fixtures/node_modules/**/*
+*.log
+test/e2e-hits.log
+.DS_Store
+Thumbs.db

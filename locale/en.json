@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "插件代理",
+    "description": "为指定的 DeepSeek Harness 插件配置网络代理，按插件包名分流到不同代理。",
+    "detail": "detail/DETAIL.md"
+  }
+}
